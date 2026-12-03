@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summarize Changes"
+  short_description: "Explain repository changes in plain language"
+  default_prompt: "Use $summarize-changes to explain the changes in this repository."
